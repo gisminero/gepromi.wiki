@@ -5,7 +5,7 @@
 #### Plazo
 #### Flujo de Tareas
 #### Minerales
-#### Departamentos
+#### [Departamento](https://github.com/gisminero/gepromi/wiki/Departamento)
 #### Grupos de Notificación
 #### Feriados
 #### Plantillas

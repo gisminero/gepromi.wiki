@@ -1,4 +1,4 @@
-# 1. Home
+# [1. Home](https://github.com/gisminero/gepromi/wiki)
 # 2. Herramientas de Desarrollo
 # 3. Módulos
 ## Especificaciones Técnicas# 

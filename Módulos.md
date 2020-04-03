@@ -1,6 +1,6 @@
 #### Expediente
 #### [Estado Legal](https://github.com/gisminero/gepromi/wiki/Estado-Legal)
-#### Procedimientos
+#### [Procedimientos](https://github.com/gisminero/gepromi/wiki/Procedimientos)
 #### Tareas
 #### Plazo
 #### Flujo de Tareas

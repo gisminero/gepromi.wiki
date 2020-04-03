@@ -1,5 +1,5 @@
 #### Expediente
-#### Estado Legal
+#### [Estado Legal](https://github.com/gisminero/gepromi/wiki/Estado-Legal)
 #### Procedimientos
 #### Tareas
 #### Plazo

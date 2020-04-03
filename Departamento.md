@@ -3,4 +3,4 @@ Al cargar el expediente, se despliega una lista con las localidades de la provin
 
 ![image](https://user-images.githubusercontent.com/61016845/78285786-1538a780-74f7-11ea-9bb6-6b62d7f2e5f3.png)
 
-**[Especificación Técnica](https://github.com/gisminero/gepromi/wiki/Esp.-Departamento)**
+**[Especificaciones Técnicas](https://github.com/gisminero/gepromi/wiki/Esp.-Departamento)**

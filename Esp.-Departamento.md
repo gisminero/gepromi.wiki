@@ -1,9 +1,9 @@
   
-   **'Name':** GeProMi Departamento
+   **Name:** GeProMi Departamento
 
-   **'Author':**  "Gis Minero Nacional"
+   **Author:**  "Gis Minero Nacional"
 
-   **'website':**  "http://www.gismineronacional.com",
+   **website:**  "http://www.gismineronacional.com",
 
   ### Necesita de los siguientes módulos para funcionar correctamente:
 

@@ -1,18 +1,28 @@
 Las  variables deben contener  solo  letras  minúsculas, usar separadores  de  guión  bajo  y  tener un nombre  razonable  para  indicar su  propósito  y  contenido. Las  variables  muy  cortas, que  no  son de  palabras, solo  deben  usarse como  iteradores  en  los bucles  for (). 
 
-INCORRECTO: 
+### INCORRECTO:
 
-$j =  'foo';          //  letras simples  solo  para  for()  y  otros  loops 
+* letras simples  solo  para  for()  y  otros  loops 
+
+    $j =  'foo';     
+
+* No  colocar mayusculas  al  inicio  en las variables     
          
-$Str                 //  No  colocar mayusculas  al  inicio  en las variables    
+    $Str  
+               
+* No  delimiter  palabras con  mayusculas en  medio  de  la  variale
   
-$bufferedText         // No  delimiter  palabras con  mayusculas en  medio  de  la  variale       
-    
-$groupid                //  Para  agrupar dos  palabras usar  guion  bajo
+    $bufferedText         
 
-$nombre_de_ultima_ciudad_usada        //  Demasiado  larga 
+* Para  agrupar dos  palabras usar  guion  bajo  
 
-CORRECTO:
+    $groupid     
+
+* Demasiado  larga          
+
+    $nombre_de_ultima_ciudad_usada        
+
+### CORRECTO:
 
  for ($j =  0;  $j <  10;  $j++)
 

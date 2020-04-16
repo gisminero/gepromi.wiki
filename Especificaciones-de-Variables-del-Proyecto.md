@@ -2,15 +2,24 @@ Las  variables deben contener  solo  letras  minúsculas, usar separadores  de  
 
 INCORRECTO: 
 
-$j =  'foo';      //  letras simples  solo  para  for()  y  otros  loops          
-$Str             //  No  colocar mayusculas  al  inicio  en las variables      
-$bufferedText      // No  delimiter  palabras con  mayusculas en  medio  de  la  variale           
-$groupid            //  Para  agrupar dos  palabras usar  guion  bajo
-$nombre_de_ultima_ciudad_usada  //  Demasiado  larga 
+$j =  'foo';          //  letras simples  solo  para  for()  y  otros  loops 
+         
+$Str                 //  No  colocar mayusculas  al  inicio  en las variables    
+  
+$bufferedText         // No  delimiter  palabras con  mayusculas en  medio  de  la  variale       
+    
+$groupid                //  Para  agrupar dos  palabras usar  guion  bajo
+
+$nombre_de_ultima_ciudad_usada        //  Demasiado  larga 
 
 CORRECTO:
+
  for ($j =  0;  $j <  10;  $j++)
+
  $str
+
  $buffer 
+
  $group_id
+
  $ultima_ciudad 

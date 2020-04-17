@@ -10,3 +10,5 @@ La mayoría de los módulos de Ge.Pro.Mi figuran de esta forma
 La versión de la base utilizada en el estado actual del desarrollo es **ODDO 10**. Si cambia la  versión de ODDO, deberá crearse un nuevo branch.
 
 Requiere conocimientos en **Python**, la versión que se utilizó para el desarrollo de la aplicación fue **Python 2.7**.
+
+[Sugerencias Utiles](https://github.com/gisminero/gepromi/wiki/Sugerencias-Utiles)

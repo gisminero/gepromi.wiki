@@ -26,3 +26,5 @@ Hola, soy un comentario`
 
 `con varias líneas
 '''`
+
+[Volver](https://github.com/gisminero/gepromi/wiki/Sugerencias-Utiles)

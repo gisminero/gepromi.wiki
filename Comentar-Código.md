@@ -15,7 +15,7 @@ La primera, y más simple, es la de crear nuestro comentario anteponiéndole el 
 La segunda manera de realizar un comentario es, igual que la primera, solo que detrás de una sentencia. A veces necesitamos explicar el uso de líneas de código para una mejor comprensión del código. Aquí entra en juego esta forma de comentar código. El funcionamiento es simple, tras la sentencia añadimos el comentario en cuestión al igual que haríamos en el anterior método. Os pongo un ejemplo:
 
 
-`print "Mostramos esto por pantalla" .# y comento la jugada`
+`print "Mostramos esto por pantalla" .# sentencia para Mostrar texto en pantalla`
 
 
 Si por el contrario deseamos introducir un comentario de varias líneas, necesitaríamos otro método para realizarlo. No es porque con las almohadillas no se pueda, sino porque la manera que te vamos a explicar a continuación es mucho más cómoda de llevar a cabo. Se trata de poner una línea con tres comillas, da igual que sean simples o dobles, después el comentario y, para cerrar, otra línea con tres comillas.

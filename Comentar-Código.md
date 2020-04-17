@@ -22,7 +22,7 @@ Si por el contrario deseamos introducir un comentario de varias líneas, necesit
 
 
 `'''
-Hola, soy un comentario
+Hola, soy un comentario`
 
-con varias líneas
+`con varias líneas
 '''`

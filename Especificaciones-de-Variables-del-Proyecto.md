@@ -10,7 +10,7 @@ Las  variables deben contener  solo  letras  minúsculas, usar separadores  de  
          
     $Str  
                
-* No  delimiter  palabras con  mayusculas en  medio  de  la  variale
+* No  delimitar  palabras con  mayusculas en  medio  de  la  variale
   
     $bufferedText         
 

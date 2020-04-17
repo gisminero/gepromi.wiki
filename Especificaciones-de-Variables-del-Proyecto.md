@@ -33,3 +33,6 @@ Las  variables deben contener  solo  letras  minúsculas, usar separadores  de  
  $group_id
 
  $ultima_ciudad 
+
+
+[Volver](https://github.com/gisminero/gepromi/wiki/Sugerencias-Utiles)

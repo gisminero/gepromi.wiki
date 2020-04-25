@@ -18,7 +18,7 @@ La segunda manera de realizar un comentario es, igual que la primera, solo que d
 `print "Mostramos esto por pantalla" .# sentencia para Mostrar texto en pantalla`
 
 
-Si por el contrario deseamos introducir un comentario de varias líneas, necesitaríamos otro método para realizarlo. No es porque con las almohadillas no se pueda, sino porque la manera que te vamos a explicar a continuación es mucho más cómoda de llevar a cabo. Se trata de poner una línea con tres comillas, da igual que sean simples o dobles, después el comentario y, para cerrar, otra línea con tres comillas.
+Si por el contrario deseamos introducir un comentario de varias líneas, necesitaríamos otro método para realizarlo. No es porque con las almohadillas no se pueda, sino porque la manera que vamos a explicar a continuación es mucho más cómoda de llevar a cabo. Se trata de poner una línea con tres comillas, da igual que sean simples o dobles, después el comentario y, para cerrar, otra línea con tres comillas.
 
 
 `'''

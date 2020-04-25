@@ -7,7 +7,7 @@ Los comentarios en Python, al igual que sucede en otros lenguajes de programaci�
 **En python los comentarios se pueden poner de dos formas:**
 
 
-La primera, y más simple, es la de crear nuestro comentario anteponiéndole el caracter # delante del texto. Es decir, si queremos comentar este texto: "Función que redondea a la alza", tendríamos que ponerlo así: "# Función que redondea a la alza". Aquí un ejemplo de uso de cómo sería un comentario con almohadilla:
+La primera, y más simple, es la de crear nuestro comentario anteponiéndole el caracter # delante del texto. Es decir, si queremos comentar este texto: "Función que redondea", tendríamos que ponerlo así: "# Función que redondea". Aquí un ejemplo de uso de cómo sería un comentario con almohadilla:
 
 
 `" # Hola, estoy comentando en Python "`

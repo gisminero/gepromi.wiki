@@ -1,7 +1,7 @@
 #### Expediente
 #### [Estado Legal](https://github.com/gisminero/gepromi/wiki/Estado-Legal)
 #### [Procedimientos](https://github.com/gisminero/gepromi/wiki/Procedimientos)
-#### Tareas
+#### [Tareas](https://github.com/gisminero/gepromi/wiki/Tareas)
 #### Plazo
 #### Flujo de Tareas
 #### Minerales

@@ -1,8 +1,8 @@
 **Nombre:** GeProMi Tareas
 
-**autor:** SIG Minero Nacional
+**Autor:** SIG Minero Nacional
 
-**sitio web:**
+**Sitio web:**
 
 
     # Las categorías se pueden usar para filtrar módulos en la lista de módulos

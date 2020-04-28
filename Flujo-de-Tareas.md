@@ -1,5 +1,12 @@
+### Flujo de Tareas
+
+ Incorpora utilidades para la creación de un flujo de de tareas para cada procedimiento minero.
+
 ![image](https://user-images.githubusercontent.com/61016845/78295782-0a840f80-7503-11ea-98f7-85fb834e6f19.png)
 
-![image](https://user-images.githubusercontent.com/61016845/78295832-1cfe4900-7503-11ea-99c6-e461c480bed4.png)
+ Este módulo ofrece la opción de exportar el flujo, generando un archivo de extensión  **.csv**, el cual puede abrirse como una planilla de de Excel
+
+![Nombre](https://user-images.githubusercontent.com/61016845/80535604-75e0c600-8977-11ea-8e12-4a2f16f0fb5f.png)
+
 
 ![image](https://user-images.githubusercontent.com/61016845/78295881-2f788280-7503-11ea-8c9a-c1ddb52d28d2.png)

@@ -9,3 +9,6 @@
 
 
 ![image](https://user-images.githubusercontent.com/61016845/78295881-2f788280-7503-11ea-8c9a-c1ddb52d28d2.png)
+
+
+[Especificaciones Técnicas](https://github.com/gisminero/gepromi/wiki/Especificaciones-de-Flujos-de-Tareas)

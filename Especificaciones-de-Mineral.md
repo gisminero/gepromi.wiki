@@ -1,21 +1,14 @@
 
-    'nombre' : "GeProMi Mineral" ,
+ **Nombre:**  GeProMi Mineral
 
-    'resumen' : "" "
-        Permite administrar los minerales con los que trabaja el sistema "" " ,
+ **Autor:**  Gis Minero Nacional
 
-    'descripción' : "" "
-        Administrar Minerales
-    "" " ,
+ **Sitio web:** 
 
-    «autor» : "Gis Minero Nacional" ,
-    'sitio web' : "http://www.gismineronacional.com" ,
+ Necesita de los siguientes módulos para funcionar correctamente:
 
-    # Las categorías se pueden usar para filtrar módulos en la lista de módulos
-    # Verifique https://github.com/odoo/odoo/blob/master/odoo/addons/base/module/module_data.xml
-    # para la lista completa
-    'category' : 'Sin clasificar ' ,
-    'version' : '0.1' ,
+    >> gepromi
 
-    # cualquier módulo necesario para que este funcione correctamente
-    'depende' : [ 'gepromi' ]
+
+
+[Volver](https://github.com/gisminero/gepromi/wiki/Mineral)

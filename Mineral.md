@@ -1,0 +1,1 @@
+Permite administrar los minerales con los que trabaja el sistema.

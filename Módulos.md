@@ -3,7 +3,7 @@
 #### [Procedimientos](https://github.com/gisminero/gepromi/wiki/Procedimientos)
 #### [Tareas](https://github.com/gisminero/gepromi/wiki/Tareas)
 #### [Flujo de Tareas](https://github.com/gisminero/gepromi/wiki/Flujo-de-Tareas)
-#### Minerales
+#### [Mineral](https://github.com/gisminero/gepromi/wiki/Mineral)
 #### [Departamento](https://github.com/gisminero/gepromi/wiki/Departamento)
 #### Grupos de Notificación
 #### Feriados

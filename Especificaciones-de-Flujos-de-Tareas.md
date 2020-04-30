@@ -1,7 +1,6 @@
+**Nombre:** GeProMi Flujo de Tareas 2
 
-**Nombre:** "GeProMi Flujo de Tareas 2" 
-
-**Autor:** "SIG Minero Nacional" 
+**Autor:** SIG Minero Nacional
 
 **Sitio Web:** 
 

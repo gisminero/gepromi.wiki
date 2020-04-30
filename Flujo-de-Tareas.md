@@ -1,4 +1,3 @@
-### Flujo de Tareas
 
  Incorpora utilidades para la creación de un flujo de de tareas para cada procedimiento minero.
 

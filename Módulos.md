@@ -5,7 +5,7 @@
 #### [Flujo de Tareas](https://github.com/gisminero/gepromi/wiki/Flujo-de-Tareas)
 #### [Mineral](https://github.com/gisminero/gepromi/wiki/Mineral)
 #### [Departamento](https://github.com/gisminero/gepromi/wiki/Departamento)
-#### Grupos de Notificación
+#### [Notificaciones](https://github.com/gisminero/gepromi/wiki/Notificaciones)
 #### Feriados
 #### Plantillas
 #### Tipo de Documento

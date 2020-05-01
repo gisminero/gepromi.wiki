@@ -29,5 +29,5 @@ También se puede visualizar si un expediente tiene un plazo vencido cuando se a
 ![plazos](https://user-images.githubusercontent.com/61016845/80768453-d52e0a00-8b20-11ea-926a-2cc1728400d3.jpg)
 
 
- 
+ [Especificaciones Técnicas](https://github.com/gisminero/gepromi/wiki/Especificaciones-de-Notificaciones)
     

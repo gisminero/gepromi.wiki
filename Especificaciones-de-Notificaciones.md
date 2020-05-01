@@ -21,7 +21,6 @@ Necesita de los siguientes módulos para funcionar correctamente:
         'views/views_feriados.xml',
         'views/views_plazos.xml',
         'views/views_over.xml',
-        # 'views/views_popup.xml',
         'data/auto_server.xml',
         'data/ini.xml',
     ],

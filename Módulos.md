@@ -6,7 +6,7 @@
 #### [Mineral](https://github.com/gisminero/gepromi/wiki/Mineral)
 #### [Departamento](https://github.com/gisminero/gepromi/wiki/Departamento)
 #### [Notificaciones](https://github.com/gisminero/gepromi/wiki/Notificaciones)
-#### Feriados
+#### [Pase](https://github.com/gisminero/gepromi/wiki/Pase-de-Expediente)
 #### Plantillas
 #### Tipo de Documento
 #### Doc Digital

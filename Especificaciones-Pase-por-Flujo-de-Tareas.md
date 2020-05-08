@@ -2,8 +2,9 @@
 
 **Descripcion:**
        
-       Recordar otorgar permisos si necesitamos que el usuario ingrese Documentos en el Flujo. En el caso que el trámite 
-       se encuentre con flujo construido, se seguirá por el flujo de tareas.
+       Recordar otorgar permisos si necesitamos que el usuario ingrese Documentos en el Flujo.
+       En el caso que el trámite se encuentre con flujo construido, se seguirá por el flujo de tareas.
+
        Ultima versión 07-08-2019 - Solucionado el problema al ingresar documentos en el flujo
   
 

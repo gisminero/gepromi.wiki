@@ -6,6 +6,8 @@ El despliegue de pantalla que se visualizará será el siguiente:
 
 ![paseof](https://user-images.githubusercontent.com/61016845/81452003-1dba7880-915c-11ea-86c0-aac5928a6637.jpg)
 
+[Especificaciones Técnicas](https://github.com/gisminero/gepromi/wiki/Expecificaciones-Pase-por-Oficina)
+
 ### 2. Envío de Expediente dentro del Flujo
 
 Si un expediente debe seguir un trámite y este trámite tiene un flujo definido, el movimiento de expediente será por flujo de tarea. 

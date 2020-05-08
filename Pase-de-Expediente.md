@@ -16,5 +16,4 @@ Cuando se asigna un expediente al flujo, según la oficina en la que se encuentr
 
 ![pasepf](https://user-images.githubusercontent.com/61016845/81452981-c9fd5e80-915e-11ea-9a5e-748acb7efa6f.jpg)
 
-
-
+[Especificaciones Técnicas](https://github.com/gisminero/gepromi/wiki/Especificaciones-Pase-por-Flujo-de-Tareas)

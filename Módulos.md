@@ -7,6 +7,7 @@
 #### [Departamento](https://github.com/gisminero/gepromi/wiki/Departamento)
 #### [Notificaciones](https://github.com/gisminero/gepromi/wiki/Notificaciones)
 #### [Pase](https://github.com/gisminero/gepromi/wiki/Pase-de-Expediente)
+#### [doc_digital](https://github.com/gisminero/gepromi/wiki/doc_digital)
 #### Plantillas
 #### Tipo de Documento
-#### Doc Digital
+

@@ -15,3 +15,5 @@ Cada archivo que ingresa al sistema tiene los siguientes atributos obligatorios:
 
 ![dig1](https://user-images.githubusercontent.com/61016845/81874754-f3e6c480-9554-11ea-9762-5e12e8c86c1d.jpg)
 
+[Especificaciones Técnicas](https://github.com/gisminero/gepromi/wiki/Expecificaciones-Doc-Dig)
+

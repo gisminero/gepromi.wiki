@@ -5,10 +5,11 @@
        
 **Descripción:**
 
-        Este archivo tiene la función de brindar soporte para el expediente digital.
-        Se destacan las siguientes funciones:
-        * Soporte para documento adjunto, el cual debe mostrar de alguna manera en el cuerpo del expediente.
-        * Soporte para agregar archivo al documento adjunto. Para lo cual se deberán poder unir archivos PDF, sean 
+    Este archivo tiene la función de brindar soporte para el expediente digital.
+
+    Se destacan las siguientes funciones:
+     * Soporte para documento adjunto, el cual debe mostrar de alguna manera en el cuerpo del expediente.
+     * Soporte para agregar archivo al documento adjunto. Para lo cual se deberán poder unir archivos PDF, sean 
        firmados digitalmente o no.
  
 **Autor:** Gis Minero Nacional

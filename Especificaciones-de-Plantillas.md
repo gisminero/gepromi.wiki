@@ -14,4 +14,12 @@
 
 Necesita de los siguientes módulos para funcionar correctamente:
 
-    'depende' : [ 'base' , 'gepromi' , 'tarea' , 'procedimiento' , 'expediente' ],
+    >> base
+    
+    >> gepromi
+
+    >> tarea
+  
+    >> procedimiento
+
+    >> expediente

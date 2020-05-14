@@ -24,3 +24,5 @@ Necesita de los siguientes módulos para funcionar correctamente:
     >> procedimiento
 
     >> expediente
+
+[Volver](https://github.com/gisminero/gepromi/wiki/Plantilla)

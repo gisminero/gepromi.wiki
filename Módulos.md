@@ -8,6 +8,6 @@
 #### [Notificaciones](https://github.com/gisminero/gepromi/wiki/Notificaciones)
 #### [Pase](https://github.com/gisminero/gepromi/wiki/Pase-de-Expediente)
 #### [doc_digital](https://github.com/gisminero/gepromi/wiki/doc_digital)
-#### Plantillas
+#### [Plantilla](https://github.com/gisminero/gepromi/wiki/Plantilla)
 #### Tipo de Documento
 

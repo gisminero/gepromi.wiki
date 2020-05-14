@@ -16,3 +16,5 @@ almacenados como plantillas en el menú **Plantillas Relacionales**
 
 ![plantlista](https://user-images.githubusercontent.com/61016845/81992964-13e0bb80-961b-11ea-91bf-68256ad9d356.jpg)
 
+[Especificaciones Técnicas](https://github.com/gisminero/gepromi/wiki/Especificaciones-de-Plantillas)
+
